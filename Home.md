@@ -42,16 +42,8 @@ This section provides insights into the development workflow, code structure, an
 ---
 
 ## 📌 Use Cases
-This section documents real-world scenarios where this project is applied.
 
-📌 **Example Use Cases:**
-1. **User Authentication** – How users sign up, log in, and manage accounts.
-2. **Feature X** – Detailed explanation of a specific feature.
-3. **Error Handling** – Common errors and how they are managed.
-
-🔗 Related Links:
-- [User Stories](https://github.com/org/repo/wiki/User-Stories)
-- [Use Case Diagrams](https://github.com/org/repo/wiki/Use-Case-Diagrams)
+- [Use Cases](https://github.com/bakethi/LAG-Missionplanning/wiki/Use-Cases)
 
 ---
 
