@@ -138,16 +138,16 @@ docs(readme): update installation steps
 ## 📂 Project Structure
 ```
 /project-name
-│── /src            # Source code
-│── /tests          # Test cases
-│── /docs           # Documentation
-│── .flake8         # Linter config
-│── pyproject.toml  # Black & isort config
-│── requirements-dev.txt  # Dev dependencies
-│── pre-commit-config.yaml  # Pre-commit hooks
-```
+│── /algorithms            # Implementation of PPO and MPPO
+│── /assets                # Gifs and Images for the readme
+│── /docs                  # old readme's
+│── /envs                  # core of the project
+│── /renders               # visualization scripts via TacView
+│── /runner                # OpenAI base framework for rl agent training
+│── /scripts               # bash scripts for different experiments
+│── /tests                 # Test cases
+│── config.py              # different parsers
 
----
 
 ## 💬 Reporting Issues
 If you encounter a bug or have a feature request:
