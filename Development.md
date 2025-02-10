@@ -6,7 +6,7 @@ This section provides an in-depth analysis of the LAG code, outlining the archit
 
 ### Overview
 
-LAG is controlled via different bash scripts that extract information from `.xml` config files and run experiments. The central component, `train_jsbsim.py`, orchestrates all elements for reinforcement learning (RL) training. The system is built from the following six main components:
+LAG is controlled via different bash scripts that extract information from `.xml` config files and run experiments. The central component, `train_jsbsim.py`, orchestrates all elements for reinforcement learning (RL) training. The system is built from the following seven main components:
 
 ### Project Directory Structure
 
@@ -64,16 +64,6 @@ Below is a link for the Lucidchart diagram that visually represents the structur
    - **LAG Code Flow Diagram**  
      ![LAG File Dependency](https://github.com/user-attachments/assets/e073d7dc-e498-49a7-af73-747e47e3e06e)
 
-### Key Code Components
-- **LAG Manager**: This is responsible for aggregating the links and managing traffic across them.
-- **Link Aggregation Control Protocol (LACP)**: Implements the protocol for automatic configuration and maintenance of the aggregated links.
-  
-Provide further details about each component here.
-
-### Code Review & Optimization
-- Review performance of key parts of the LAG code.
-- Identify areas for code optimization and refactoring.
-  
 ---
 
 ## Extension Planning
@@ -81,8 +71,7 @@ Provide further details about each component here.
 This section covers the planning for extending the functionality of the current repository. It includes ideas for future features and improvements, and a roadmap for how the extensions will be implemented.
 
 ### Overview
-- List and describe potential extensions or features to be added.
-- Identify the goals and requirements for each extension.
+The repo will be extended to cover OpStories01, 02, 03 and 04. Alle Stories are considered complete when an Agent can be successfully trained to complete the mission and visualization is possible.
 
 ### Lucidchart Diagram
 Below is a placeholder for the Lucidchart diagram that illustrates the design and planned flow of the extensions.
@@ -95,12 +84,16 @@ Below is a placeholder for the Lucidchart diagram that illustrates the design an
      ![Extension Architecture](https://path/to/your/extension-image.png)
 
 ### Feature Roadmap
-- **Feature 1**: Describe the first extension and its expected impact.
-- **Feature 2**: Describe the second extension and how it will improve the system.
+Roadmap can be found here [Roadmap](https://github.com/users/bakethi/projects/1/views/1)
 
 ### Implementation Plan
-- Break down the steps needed to implement each extension.
-- Provide a timeline or expected completion date.
+| Milestone          | Description                          | Deadline       |
+|--------------------|--------------------------------------|----------------|
+| **OpStory01**    | Agent trained on OpStory01 and completes Mission successfully. Implementation passes all unit tests. Visualization visually pleasing.  | 31-03-2025     |
+| **OpStory02**    | Agent trained on OpStory02 and completes Mission successfully. Implementation passes all unit tests. Visualization visually pleasing  | 30-04-2025     |
+| **OpStory03**    | Agent trained on OpStory03 and completes Mission successfully. Implementation passes all unit tests. Visualization visually pleasing  | 30-04-2025     |
+| **OpStory04**    | Agent trained on OpStory04 and completes Mission successfully. Implementation passes all unit tests. Visualization visually pleasing  | 19-05-2025     |
+
 
 ---
 
