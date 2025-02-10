@@ -1,4 +1,4 @@
-# Use Cases
+# Operational Stories
 
 ## Overview  
 This page outlines the primary use cases for **LAG-Missionplanning**, describing how different users interact with the system to achieve their goals.
