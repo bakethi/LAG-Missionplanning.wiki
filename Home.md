@@ -31,13 +31,10 @@ This section provides insights into the development workflow, code structure, an
 
 📌 **Topics Covered:**
 - **Code Structure** – Overview of project folders and files.
-- **Contribution Guidelines** – Learn how to contribute.
-- **API Documentation** – Reference for backend services.
+- **Extension Plan** – Learn how to contribute.
 
 🔗 Related Links:
-- [Code Structure](https://github.com/org/repo/wiki/Code-Structure)
-- [Contribution Guidelines](https://github.com/org/repo/wiki/Contributing)
-- [API Documentation](https://github.com/org/repo/wiki/API-Docs)
+- [Development](https://github.com/bakethi/LAG-Missionplanning/wiki/Development)
 
 ---
 
