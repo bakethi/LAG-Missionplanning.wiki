@@ -7,7 +7,6 @@ Welcome to the **LAG-Missionplanning** documentation! This wiki contains all the
 - [🛠 Development](#-development)
 - [📌 Operational Stories](#-OpStories)
 - [📢 Contribution Guide](#-contribution-guide)
-- [📄 API Documentation](#-api-documentation)
 - [📂 Other Resources](#-other-resources)
 
 ---
@@ -47,18 +46,10 @@ This section provides insights into the development workflow, code structure, an
 ## 📢 Contribution Guide
 Want to contribute? Check out our [Contribution Guidelines](https://github.com/bakethi/LAG-Missionplanning/wiki/Contribution-Guide) for how to report issues, submit pull requests, and improve this project.
 
----
-
-## 📄 API Documentation
-For developers integrating with the system, refer to the [API Documentation](https://github.com/org/repo/wiki/API-Docs).
 
 ---
 
 ## 📂 Other Resources
-- [📌 Roadmap](https://github.com/org/repo/wiki/Roadmap)
-- [📢 Release Notes](https://github.com/org/repo/wiki/Release-Notes)
-- [🛠 Troubleshooting](https://github.com/org/repo/wiki/Troubleshooting)
+- [📌 Roadmap](https://github.com/users/bakethi/projects/1/views/1)
 
----
-
-📌 **Need help?** Join our [Discussions](https://github.com/org/repo/discussions) or [open an issue](https://github.com/org/repo/issues).  
+ 
