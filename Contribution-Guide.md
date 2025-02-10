@@ -147,7 +147,7 @@ docs(readme): update installation steps
 │── /scripts               # bash scripts for different experiments
 │── /tests                 # Test cases
 │── config.py              # different parsers
-
+```
 
 ## 💬 Reporting Issues
 If you encounter a bug or have a feature request:
