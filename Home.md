@@ -56,7 +56,7 @@ This section documents real-world scenarios where this project is applied.
 ---
 
 ## 📢 Contribution Guide
-Want to contribute? Check out our [Contribution Guidelines](https://github.com/org/repo/wiki/Contributing) for how to report issues, submit pull requests, and improve this project.
+Want to contribute? Check out our [Contribution Guidelines](https://github.com/bakethi/LAG-Missionplanning/wiki/Contribution-Guide) for how to report issues, submit pull requests, and improve this project.
 
 ---
 
