@@ -1,23 +1,68 @@
-# Repository Development Documentation
+# Development
 
 ## LAG Code Analysis
 
 This section provides an in-depth analysis of the LAG code, outlining the architecture, key components, and important implementation details.
 
 ### Overview
-- Describe the high-level structure of the LAG code.
-- Provide key insights into the flow and logic of the code.
-- Identify any known bottlenecks or areas that require optimization.
+
+LAG is controlled via different bash scripts that extract information from `.xml` config files and run experiments. The central component, `train_jsbsim.py`, orchestrates all elements for reinforcement learning (RL) training. The system is built from the following six main components:
+
+### Project Directory Structure
+
+/project-root  
+│  
+├── /envs  
+│  
+├── /tasks  
+│  
+├── /reward_functions  
+│  
+├── /runner  
+│  
+├── /termination_condition  
+│  
+├── /algorithms_utils  
+│  
+└── /JSBSim_core  
+
+
+
+1. **envs**:  
+   These represent various scenarios, including:
+   - Heading
+   - Single combat
+   - Multi combat
+
+2. **tasks**:  
+   These aggregate different components into one unified use case.
+
+3. **reward functions**:  
+   These functions shape the behavior of the agent through reward shaping.
+
+4. **runner**:  
+   This component integrates the JSBSim core with an OpenAI RL training framework.
+
+5. **termination condition**:  
+   Ensures that training doesn't get stuck by setting up proper stopping conditions.
+
+6. **algorithms/utils**:  
+   Helper scripts that support neural network (NN) implementation.
+
+7. **JSBSim/core**:  
+   This is responsible for implementing high-fidelity aviation simulation.
+
 
 ### Lucidchart Diagram
-Below is a placeholder for the Lucidchart diagram that visually represents the structure or flow of the LAG code.
+Below is a link for the Lucidchart diagram that visually represents the structure or flow of the LAG code. You can also find detailed documentation of each file here: [Detailed_Code_Analysis.pdf](https://github.com/user-attachments/files/18734152/Detailed_Code_Analysis.pdf)
+
 
 - **Link to Lucidchart Diagram**  
-  [View Lucidchart Diagram](https://lucidchart.com/path/to/your/LAG-diagram)
+  [View Lucidchart Diagram](https://lucid.app/lucidchart/935c645e-e7ad-4b47-bac9-18ab1dae8696/edit?viewport_loc=-936%2C-1242%2C7904%2C4005%2C0_0&invitationId=inv_893e8473-4ca9-4742-9816-b6c80a48b06d)
 
-   OR if you have an image:
+
    - **LAG Code Flow Diagram**  
-     ![LAG Code Flow Diagram](https://path/to/your/LAG-image.png)
+     ![LAG File Dependency](https://github.com/user-attachments/assets/e073d7dc-e498-49a7-af73-747e47e3e06e)
 
 ### Key Code Components
 - **LAG Manager**: This is responsible for aggregating the links and managing traffic across them.
