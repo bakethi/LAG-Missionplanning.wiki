@@ -62,7 +62,8 @@ Below is a link for the Lucidchart diagram that visually represents the structur
 
 
    - **LAG Code Flow Diagram**  
-     ![LAG File Dependency](https://github.com/user-attachments/assets/e073d7dc-e498-49a7-af73-747e47e3e06e)
+     <img src="https://github.com/user-attachments/assets/e073d7dc-e498-49a7-af73-747e47e3e06e" alt="LAG File Dependency" width="600" />
+
 
 ---
 
@@ -77,11 +78,16 @@ The repo will be extended to cover OpStories01, 02, 03 and 04. Alle Stories are 
 Below is a placeholder for the Lucidchart diagram that illustrates the design and planned flow of the extensions.
 
 - **Link to Lucidchart Diagram**  
-  [View Lucidchart Diagram](https://lucid.app/lucidchart/ccdc40c1-239a-458c-a87b-fb2f1e52679b/edit?viewport_loc=-5883%2C-4213%2C23203%2C11758%2C0_0&invitationId=inv_4127f1d2-a153-436b-84a8-8169aaef75b1)
+  [View Lucidchart Diagram](https://lucid.app/lucidchart/ccdc40c1-239a-458c-a87b-fb2f1e52679b/edit?invitationId=inv_4127f1d2-a153-436b-84a8-8169aaef75b1)
 
-   OR if you have an image:
-   - **Extension Architecture**  
-     ![Extension Architecture](https://path/to/your/extension-image.png)
+
+   - **Extension Architecture** 
+
+       <img src="https://github.com/user-attachments/assets/bfa24834-5e63-4e5c-86ac-eb2d2377b853" alt="Task Extension" width="300" />
+       <img src="https://github.com/user-attachments/assets/7df0a00e-c8ed-4469-b7c5-cd96866e4c5b" alt="Environment Extension" width="300" />
+       <img src="https://github.com/user-attachments/assets/817ed3d4-cbfc-4d41-8447-f85307221597" alt="Reward Extension" width="300" />
+
+
 
 ### Feature Roadmap
 Roadmap can be found here [Roadmap](https://github.com/users/bakethi/projects/1/views/1)
