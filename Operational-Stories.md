@@ -77,7 +77,7 @@ Red Airbase is guarded by Red Air2Air Fighters that has to be dealt with by Blue
 - Red A2A Forces are dealt with
 - Atleast one Blue Fighter returns to base area 
 
-![OpStory02](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory02.gif)
+![OpStory02](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory02_compressed.gif)
 ---
 
 
@@ -118,7 +118,7 @@ Red Airbase is guarded by Red SAM Sites with Red Radarstation that provides inte
 - Red SAM Sites are dealt with
 - Atleast one Blue Fighter returns to base area 
 
-![OpStory03](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory03.gif)
+![OpStory03](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory03_compressed.gif)
 
 ---
  
