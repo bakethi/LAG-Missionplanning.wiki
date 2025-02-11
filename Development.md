@@ -10,7 +10,7 @@ LAG is controlled via different bash scripts that extract information from `.xml
 
 ### Project Directory Structure
 
-/project-root  
+/LAG
 │  
 ├── /envs  
 │  
@@ -38,7 +38,7 @@ LAG is controlled via different bash scripts that extract information from `.xml
    These aggregate different components into one unified use case.
 
 3. **reward functions**:  
-   These functions shape the behavior of the agent through reward shaping.
+   These functions manipulate the behavior of the agent through reward shaping.
 
 4. **runner**:  
    This component integrates the JSBSim core with an OpenAI RL training framework.
