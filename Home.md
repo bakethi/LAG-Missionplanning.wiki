@@ -16,13 +16,12 @@ This section will help you set up and run the project.
 
 📌 **Steps to get started:**
 1. **Installation** – Follow the [Installation Guide](https://github.com/bakethi/LAG-Missionplanning/wiki/Installation-Guide).
-2. **Configuration** – Learn how to set up environment variables and dependencies.
-3. **Running the Project** – Understand how to start the [training](https://github.com/bakethi/LAG-Missionplanning/wiki/Basic-Training-Run)
-4. **Understand the Use Cases** - Read [OpStories](https://github.com/bakethi/LAG-Missionplanning/wiki/Operational-Stories)
-5. **How is the original Repo Structured** - Read [Code Structure](https://github.com/bakethi/LAG-Missionplanning/wiki/Development)
-6. **How do we plan to adapt it to the OpStories** - Read [Extension Plan](https://github.com/bakethi/LAG-Missionplanning/wiki/Development)
-7. **Understand the Code Ettiquette** - Get familiar with the [Contribution Guide](https://github.com/bakethi/LAG-Missionplanning/wiki/Contribution-Guide)
-8. **What is the time frame and what are the actions** - Check out the [Roadmap](https://github.com/users/bakethi/projects/1/views/1)
+2. **Running the Project** – Understand how to start the [training](https://github.com/bakethi/LAG-Missionplanning/wiki/Basic-Training-Run)
+3. **Understand the Use Cases** - Read [OpStories](https://github.com/bakethi/LAG-Missionplanning/wiki/Operational-Stories)
+4. **How is the original Repo Structured** - Read [Code Structure](https://github.com/bakethi/LAG-Missionplanning/wiki/Development)
+5. **How do we plan to adapt it to the OpStories** - Read [Extension Plan](https://github.com/bakethi/LAG-Missionplanning/wiki/Development)
+6. **Understand the Code Ettiquette** - Get familiar with the [Contribution Guide](https://github.com/bakethi/LAG-Missionplanning/wiki/Contribution-Guide)
+7. **What is the time frame and what are the actions** - Check out the [Roadmap](https://github.com/users/bakethi/projects/1/views/1)
 
 ---
 
