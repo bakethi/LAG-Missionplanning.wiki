@@ -1,76 +1,124 @@
 # Operational Stories
 
-## Overview 
+## Overview
 
-This page outlines the primary use cases for **LAG-Missionplanning**, describing the goals of the system and what requirements it must satisfy.
-The requirements are layed out in different Operational Stories. Military equivalents of user stories. The goal is to depict all four of them. 
----
+This page outlines the primary use cases for **LAG-Missionplanning**, describing the goals of the system and what requirements it must satisfy.  
+The requirements are laid out in different Operational Stories, military equivalents of user stories. The goal is to depict all four of them.
+![image](https://github.com/user-attachments/assets/4ad9b03d-c9e1-4d9d-ad2a-059132147367)
+* Visualization via [Supreme Commander](https://en.wikipedia.org/wiki/Supreme_Commander_(video_game))
+* Base Mission is the elimination of the red airbase by blue
+* Stories 02 & 03 add successive complexity onto that
+* Story04 is the combination of all three
+* AA Refueling not relevant
 
-## Operational Story 01: Base Air 2 Ground Attack 
+## Operational Story 01: Base Air2Ground Attack 
 ![OpStory01](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory01.gif)
 
 **Description:**  
-A new user signs up for an account to access the system.
+The Blue Bomer Squad succefully destroys the Red Airbase
 
 **Actors:**  
-- User  
-- System  
+- Blue Bomber Squad
+- Red Airbase
 
 **Preconditions:**  
-- User must have a valid email address.  
-- User must agree to terms and conditions.  
+- All Positions of Red Forces are known to Blue beforehand
+- All Blue Forces are fueled, armed and fully functional
+- Red Forces defend against Blue Forces
+- No unknown events are happening 
 
 **Main Flow:**  
-1. The user navigates to the registration page.  
-2. The user enters their details (name, email, password).  
-3. The system validates the input.  
-4. If valid, the system creates an account and sends a confirmation email.  
-5. The user confirms the email.  
+1. Blue starts from Base with Ingress to Area
+2. Blue begins Ground Attack
+3. Blue Returns to Base
 
 **Alternate Flow:**  
-- If the email is already in use, an error message is displayed.  
-- If the password does not meet security requirements, the system prompts for a stronger password.  
+- None  
 
 **Postconditions:**  
-- The user has an active account and can log in.  
+- Red Airbase is destroyed
+- Atleast one Blue Fighter returns to base area 
 
 ---
 
-## Use Case 2: Password Reset  
+## OpStory02: Air2Air Patrol  
 
 **Description:**  
-A user resets their password when they forget it.
+Red Airbase is guarded by Red Air2Air Fighters that has to be dealt with by Blue before destroying the Airbase
+![image](https://github.com/user-attachments/assets/ace31d60-cd0a-4a99-83ae-7abaa52aa423)
 
 **Actors:**  
-- User  
-- System  
+- Blue Bomb Squad
+- Blue A2A Squad
+- Red Airbase
+- Red A2A Squad
 
 **Preconditions:**  
-- The user must have a registered email.  
+- All Positions of Red Forces are known to Blue beforehand
+- All Blue Forces are fueled, armed and fully functional
+- All Red Forces are fueled, armed and fully functional
+- Red Forces defend against Blue Forces
+- No unknown events are happening 
 
 **Main Flow:**  
-1. The user clicks "Forgot Password" on the login page.  
-2. The system asks for the registered email.  
-3. The system sends a password reset link.  
-4. The user clicks the link and enters a new password.  
-5. The system updates the password and confirms the change.  
+1. Blue A2A Fighters start from Base with Ingress to Area
+2. Blue A2A Fighters eliminate Red A2A Fighter and secure Air Superiority
+3. Blue Bomb Squat start from Base with Ingress to Area
+4. Blue Bomb Squat begins Ground Attack
+5. Blue Bomb Squat egress area after Ground Attack
+6. Blue A2A Fighers egress area after sweep
+7. Blue Forces return to base
 
 **Alternate Flow:**  
-- If the email is not found, an error message is displayed.  
+- None  
 
 **Postconditions:**  
-- The user can log in with the new password.  
+- Red Airbase is destroyed
+- Red A2A Forces are dealt with
+- Atleast one Blue Fighter returns to base area 
 
+![OpStory02](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory02.gif)
 ---
 
-## Additional Use Cases  
 
-- **Use Case 3: Creating a New Project**  
-- **Use Case 4: Managing User Permissions**  
-- **Use Case 5: Exporting Reports**  
+## OpStory03: SEAD  
+
+**Description:**  
+Red Airbase is guarded by Red SAM Sites with Red Radarstation that provides intel that has to be dealt with by Blue before destroying the Airbase
+![image](https://github.com/user-attachments/assets/22b599be-6025-4ff8-bafb-af4ae8b4fe8d)
+
+**Actors:**  
+- Blue Bomb Squad
+- Blue SEAD Bomber
+- Red Airbase
+- Red SAM Site
+- Red Radarstation
+
+**Preconditions:**  
+- All Positions of Red Forces are known to Blue beforehand
+- All Blue Forces are fueled, armed and fully functional
+- All Red Forces are fueled, armed and fully functional
+- Red Forces defend against Blue Forces
+- No unknown events are happening 
+
+**Main Flow:**  
+1. Blue SEAD Bomber starts from Base with Ingress to Area
+2. Blue SEAD Bomber eliminate Red Radarstation and suppressing SAM Sites
+3. Blue SEAD Bomber egress area after SEAD Task
+4. Blue Bomb Squat start from Base with Ingress to Area
+5. Blue Bomb Squat begins Ground Attack
+6. Blue Bomb Squat egress area after Ground Attack
+7. Blue Forces return to base
+
+**Alternate Flow:**  
+- None  
+
+**Postconditions:**  
+- Red Airbase is destroyed
+- Red SAM Sites are dealt with
+- Atleast one Blue Fighter returns to base area 
+
+![OpStory03](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory03.gif)
 
 ---
-
-### Notes  
-- This document is a work in progress. Feel free to contribute by editing this page!  
-- For technical implementation, refer to our [API documentation](../API-Docs).  
+ 
