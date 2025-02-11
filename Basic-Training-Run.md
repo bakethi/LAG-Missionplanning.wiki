@@ -2,7 +2,7 @@
 
 ## Overview
 
-The repo uses different [bash scripts](https://github.com/bakethi/LAG-Missionplanning/tree/9062b4f72e8568d5625ce0fe45f3342e56c97832/scripts) to interact with [scripts/train/train_jsbsim.py](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/scripts/train/train_jsbsim.py). A [config.py](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/config.py) is used to setup a parser for the arguments.
+The repo uses different [bash scripts](https://github.com/bakethi/LAG-Missionplanning/tree/9062b4f72e8568d5625ce0fe45f3342e56c97832/scripts) to interact with [scripts/train/train_jsbsim.py](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/scripts/train/train_jsbsim.py). A [config.py](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/config.py) is used to setup a parser for the arguments. To get to know more about how train_jsbsim.py works, check out the [Development Page](https://github.com/bakethi/LAG-Missionplanning/wiki/Development)
 
 ## [config.py](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/config.py)
 
