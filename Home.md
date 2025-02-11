@@ -39,7 +39,7 @@ This section provides insights into the development workflow, code structure, an
 
 ## 📌 Operational Stories
 The Use Cases that the actions are derived from. 
-- [OpStories](https://github.com/bakethi/LAG-Missionplanning/wiki/Use-Cases)
+- [OpStories](https://github.com/bakethi/LAG-Missionplanning/wiki/Operational-Stories)
 
 ---
 
