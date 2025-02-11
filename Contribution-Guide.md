@@ -50,6 +50,7 @@ def calculate_sum(a: int, b: int) -> int:
 
 ## 🩹 Linting & Formatting
 To maintain **code quality**, we enforce linting and formatting using:
+We have a pipline that automatically tests for coding ettiquete on each pull request. You can check it out [here](https://github.com/bakethi/LAG-Missionplanning/actions)
 
 💚 **Flake8** – Linting  
 💚 **Black** – Auto-formatting  
