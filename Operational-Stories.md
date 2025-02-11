@@ -122,3 +122,47 @@ Red Airbase is guarded by Red SAM Sites with Red Radarstation that provides inte
 
 ---
  
+## OpStory03: Full Mission
+
+**Description:**  
+Red Airbase is guarded by Red SAM Sites with Red Radarstation that provides intel **and** Red A2A Fighter that have to be dealt with by Blue before destroying the Airbase
+
+
+**Actors:**  
+- Blue Bomb Squad
+- Blue A2A Squad
+- Blue SEAD Bomber
+- Red Airbase
+- Red A2A Squad
+- Red SAM Site
+- Red Radarstation
+
+**Preconditions:**  
+- All Positions of Red Forces are known to Blue beforehand
+- All Blue Forces are fueled, armed and fully functional
+- All Red Forces are fueled, armed and fully functional
+- Red Forces defend against Blue Forces
+- No unknown events are happening 
+
+**Main Flow:**  
+1. Blue SEAD Bomber starts from Base with Ingress to Area
+2. Blue SEAD Bomber eliminate Red Radarstation and suppressing SAM Sites
+3. Blue SEAD Bomber egress area after SEAD Task
+4. Blue A2A Fighters start from Base with Ingress to Area
+5. Blue A2A Fighters eliminate Red A2A Fighter and secure Air Superiority
+6. Blue Bomb Squat start from Base with Ingress to Area
+7. Blue Bomb Squat begins Ground Attack
+8. Blue Bomb Squat egress area after Ground Attack
+9. Blue A2A Fighers egress area after sweep
+10. Blue Forces return to base
+
+**Alternate Flow:**  
+- None  
+
+**Postconditions:**  
+- Red Airbase is destroyed
+- Red SAM Sites are dealt with
+- Red A2A Fighters are dealt with
+- Atleast one Blue Fighter returns to base area 
+
+![OpStory04](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory04_compressed.gif)
