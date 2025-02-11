@@ -4,8 +4,8 @@ Welcome to the **LAG-Missionplanning** documentation! This wiki contains all the
 
 ## 📖 Table of Contents
 - [🚀 Getting Started](#-getting-started)
-- [🛠 Development](#-development)
 - [📌 Operational Stories](#-OpStories)
+- [🛠 Development](#-development)
 - [📢 Contribution Guide](#-contribution-guide)
 - [📂 Other Resources](#-other-resources)
 
@@ -25,6 +25,12 @@ This section will help you set up and run the project.
 
 ---
 
+## 📌 Operational Stories
+The Use Cases that the actions are derived from. 
+- [OpStories](https://github.com/bakethi/LAG-Missionplanning/wiki/Operational-Stories)
+
+---
+
 ## 🛠 Development
 This section provides insights into the development workflow, code structure, and best practices.
 
@@ -37,11 +43,6 @@ This section provides insights into the development workflow, code structure, an
 
 ---
 
-## 📌 Operational Stories
-The Use Cases that the actions are derived from. 
-- [OpStories](https://github.com/bakethi/LAG-Missionplanning/wiki/Operational-Stories)
-
----
 
 ## 📢 Contribution Guide
 Want to contribute? Check out our [Contribution Guidelines](https://github.com/bakethi/LAG-Missionplanning/wiki/Contribution-Guide) for how to report issues, submit pull requests, and improve this project.
