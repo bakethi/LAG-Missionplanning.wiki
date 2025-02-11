@@ -122,7 +122,7 @@ Red Airbase is guarded by Red SAM Sites with Red Radarstation that provides inte
 
 ---
  
-## OpStory03: Full Mission
+## OpStory04: Full Mission
 
 **Description:**  
 Red Airbase is guarded by Red SAM Sites with Red Radarstation that provides intel **and** Red A2A Fighter that have to be dealt with by Blue before destroying the Airbase
