@@ -1,11 +1,13 @@
 # Operational Stories
 
-## Overview  
-This page outlines the primary use cases for **LAG-Missionplanning**, describing how different users interact with the system to achieve their goals.
+## Overview 
 
+This page outlines the primary use cases for **LAG-Missionplanning**, describing the goals of the system and what requirements it must satisfy.
+The requirements are layed out in different Operational Stories. Military equivalents of user stories. The goal is to depict all four of them. 
 ---
 
-## Use Case 1: User Registration  
+## Operational Story 01: Base Air 2 Ground Attack 
+![OpStory01](https://github.com/bakethi/LAG-Missionplanning/blob/9062b4f72e8568d5625ce0fe45f3342e56c97832/assets/OpStory01.gif)
 
 **Description:**  
 A new user signs up for an account to access the system.
