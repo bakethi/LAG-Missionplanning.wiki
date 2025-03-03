@@ -71,7 +71,7 @@ Below is a link for the Lucidchart diagram that visually represents the structur
 This section covers the planning for extending the functionality of the current repository. It includes ideas for future features and improvements, and a roadmap for how the extensions will be implemented.
 
 ### Overview
-The repo will be extended to cover OpStories01, 02, 03 and 04. Alle Stories are considered complete when an Agent can be successfully trained to complete the mission and visualization is possible.
+The repo will be extended to cover OpStories01, 02, 03 and 04. Alle Stories are considered complete when an Agent can be successfully trained to complete the mission and visualization is possible. After the Stories are implemented more Stressors can be added.
 
 ### Lucidchart Diagram
 Below is a Lucidchart diagram that illustrates the design and planned flow of the extensions.
@@ -84,6 +84,8 @@ Below is a Lucidchart diagram that illustrates the design and planned flow of th
 <img src="https://github.com/user-attachments/assets/bfa24834-5e63-4e5c-86ac-eb2d2377b853" alt="Task Extension" width="300" />
 <img src="https://github.com/user-attachments/assets/7df0a00e-c8ed-4469-b7c5-cd96866e4c5b" alt="Environment Extension" width="300" />
 <img src="https://github.com/user-attachments/assets/817ed3d4-cbfc-4d41-8447-f85307221597" alt="Reward Extension" width="300" />
+<img src="https://github.com/user-attachments/assets/b784e3e7-e32a-42df-89d8-633d350ff737" alt="Stressors" width="600" />
+
 
 
 
